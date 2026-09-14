@@ -1,0 +1,10 @@
+category,required_information
+Input protocol,"Dataset/split, modality, frame count, sampling stride, resolution, crops/clips/views, streaming or offline"
+Model,"Exact variant, pretraining data, parameter count and precision, MAC/FLOP convention, dynamic routing policy"
+System boundary,"Decode, detector, pose, flow, tracking, preprocessing, transfer, and postprocessing included or separately timed"
+Hardware/software,"Device, clock/power mode, memory, framework, compiler/runtime, library versions, batch size, numerical precision"
+Latency,"Warm-up, synchronized repetitions, median, dispersion and/or P95, throughput separately from single-sample latency"
+Memory,"Model storage, peak activation, workspace/cache, temporal buffer, and measured peak device memory"
+Energy,"Measurement scope, sampling method, idle baseline, joules/clip or joules/frame, duration and uncertainty"
+Predictive quality,"Top-1/top-5 as applicable, macro-F1 or balanced accuracy, per-class/safety metrics, calibration and robustness"
+Reproducibility,"Code/configuration, seeds, number of runs, confidence intervals, training/search budget, unavailable fields marked NR"

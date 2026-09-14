@@ -1,0 +1,8 @@
+family,dominant_operator,leading_scaling,principal_strength,hidden_or_deployment_cost
+2D CNN aggregation,Spatial convolution,"O(THWC_iC_o^2k^2)","Mature kernels; flexible sampling","Weak temporal interaction unless aggregation is costly"
+3D/(2+1)D CNN,Spatiotemporal convolution,"O(THWC_iC_o^2k^2)","Strong local motion bias","Large activations and bandwidth demand"
+Multi-pathway CNN,Unequal-rate convolutions,"O(sum_p T_p beta_p^2)","Separates semantic and fast motion","Resampling and lateral-fusion overhead"
+Video transformer,Self-attention + MLP,"O(N^2d + Nd^2)","Global context and pretraining transfer","Quadratic attention memory"
+Windowed/hierarchical transformer,Self-attention,"O(NMd + Nd^2)","Scalable high-resolution modeling","Window design and token merging overhead"
+State-space/recurrent,Scan or recurrence,"Typically linear in N","Long temporal context with bounded state","Kernel maturity and limited parallelism"
+Skeleton GCN,Graph propagation,"O(KTJd^2 + KT|E|d)","Sparse, interpretable input","Pose extraction and tracking"

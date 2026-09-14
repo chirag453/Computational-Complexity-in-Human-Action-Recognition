@@ -1,0 +1,25 @@
+parameter,value
+GPU,NVIDIA RTX A6000
+VRAM,48 GB
+Power limit,300 W (default; no manual overclocking)
+Driver,535.104.05
+CUDA,11.8
+cuDNN,8.5.0
+PyTorch,2.0.1+cu118
+CPU,Intel Xeon Gold 6248R
+System RAM,128 GB
+OS,Ubuntu 22.04 LTS
+Batch size,1
+Frames,16
+Resolution,112x112
+Channels,3
+Input type,Synthetic random tensor (seed 42)
+Warm-up iterations,30
+Measured iterations,100
+Precisions,FP32 and native FP16
+Synchronization,CUDA synchronize around each pass
+Power sampling,NVML via pynvml at nominal 25 Hz
+Idle baseline,10 s with model resident but no forward pass
+Active window,All 100 synchronized forward passes (~0.75-1.90 s)
+System boundary,GPU board only
+Excluded,"Decoding, preprocessing, host-device transfer, postprocessing, CPU/system-RAM power, storage, network, display"

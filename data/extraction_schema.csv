@@ -1,0 +1,22 @@
+field,description,required,missing_code
+modality,"Input modality: RGB, flow, depth, skeleton, audio, IMU, event, multimodal",yes,NR
+dataset,"Dataset name and split",yes,NR
+model_backbone,"Model or backbone identifier",yes,NR
+pretraining,"Pretraining data or regime",no,NR
+frames,"Number of input frames",yes,NR
+sampling_stride,"Temporal sampling stride",no,NR
+spatial_resolution,"Spatial resolution HxW",yes,NR
+crops_views,"Number of spatial crops and temporal clips",no,NR
+parameter_precision,"Numerical precision (FP32, FP16, INT8, mixed)",no,NR
+mac_flop_convention,"MAC or FLOP convention and multiplier",yes,NR
+batch_size,"Batch size used for inference",no,NR
+hardware,"Accelerator and host hardware",yes,NR
+software_runtime,"Framework, compiler, library versions",no,NR
+latency_statistic,"Latency statistic (mean, median, P95)",no,NR
+throughput,"Throughput (clips/s or frames/s)",no,NR
+peak_memory,"Peak memory (allocated, reserved, or device)",no,NR
+power_scope,"Power measurement scope and method",no,NR
+joules_per_clip,"Energy per clip or inference in joules",no,NR
+accuracy_f1,"Top-1 accuracy or F1 score",yes,NR
+source,"Primary source citation",yes,NR
+evidence_grade,"A, B, or C",yes,NR

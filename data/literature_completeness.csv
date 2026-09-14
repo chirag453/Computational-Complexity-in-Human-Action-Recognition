@@ -1,0 +1,12 @@
+dimension,category,count,interpretation
+Dataset,Kinetics-400,10/15,"Matrix remains concentrated on Kinetics-400"
+Dataset,Something-Something V2,2/15,"Fine-grained temporal reasoning"
+Dataset,NTU RGB+D 60,2/15,"Skeleton protocols; not RGB-comparable"
+Dataset,EPIC-KITCHENS-100,1/15,"Egocentric action recognition"
+Arithmetic reporting,Exact model arithmetic,15/15,"Source-attributed count for a specified model and protocol"
+Reported field,Accuracy/effectiveness,15/15,"Metrics differ across top-1 and split accuracy"
+Reported field,Numeric parameter count,14/15,"Precision and activation storage often unspecified"
+Reported field,Exact test-view count,10/15,"Missing for five rows"
+Reported field,Measured latency,0/15,"No verified end-to-end latency measurement is ranked"
+Reported field,Measured energy/power,0/15,"No verified energy measurement is ranked"
+Reported field,Peak memory,0/15,"No verified peak-memory measurement is ranked"

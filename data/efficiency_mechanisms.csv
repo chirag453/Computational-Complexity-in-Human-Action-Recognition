@@ -1,0 +1,8 @@
+mechanism,primary_target,frequent_failure_mode,minimum_convincing_evidence
+Unstructured pruning,"Parameter count, sparse MACs","No wall-clock gain without sparse support","Density, storage format, kernel support, measured latency"
+Structured pruning,"Dense FLOPs and latency","Accuracy loss at bottlenecks/residual joins","Per-layer structure, fine-tuning budget, same-device latency"
+INT8/mixed quantization,"Storage, bandwidth, energy","Unsupported operators or calibration shift","Calibration protocol, accumulator precision, accuracy and energy"
+Distillation,"Small-model accuracy","Hidden teacher/training cost","Equal student training baseline and teacher specification"
+Low-rank factorization,"Matrix/convolution cost","Kernel-launch and intermediate overhead","Selected ranks, realized memory, end-to-end speedup"
+Dynamic inference,"Expected compute","High tail latency and batch divergence","Cost distribution, worst case, routing overhead, per-class behavior"
+Hardware-aware NAS,"Platform utility","Overfitting to one device/compiler","Search cost, measured target latency, cross-device transfer"

@@ -1,0 +1,43 @@
+HAR-Complexity-Survey-Supplement/
+├── README.md
+├── LICENSE
+├── requirements.txt
+├── environment.yml
+├── .gitignore
+├── benchmark/
+│   ├── __init__.py
+│   ├── run_benchmark.py
+│   ├── model_factory.py
+│   ├── power_sampler.py
+│   ├── timing_utils.py
+│   └── config.yaml
+├── analysis/
+│   ├── __init__.py
+│   ├── uncertainty_analysis.py
+│   ├── pareto_analysis.py
+│   └── session_summary.py
+├── data/
+│   ├── evidence_matrix.csv
+│   ├── search_strings.csv
+│   ├── extraction_schema.csv
+│   ├── reporting_checklist.csv
+│   ├── efficiency_mechanisms.csv
+│   ├── deployment_synthesis.csv
+│   ├── future_agenda.csv
+│   ├── taxonomy.csv
+│   ├── benchmark_protocol.csv
+│   └── literature_completeness.csv
+├── results/
+│   ├── raw_timings_fp32.csv
+│   ├── raw_timings_fp16.csv
+│   ├── raw_power_fp32.csv
+│   ├── raw_power_fp16.csv
+│   ├── idle_baselines.csv
+│   ├── session_summaries.csv
+│   ├── benchmark_results.csv
+│   ├── energy_edp_results.csv
+│   └── gpu_status.log
+└── docs/
+    ├── PROTOCOL.md
+    ├── EVIDENCE_GRADING.md
+    └── REPRODUCIBILITY.md

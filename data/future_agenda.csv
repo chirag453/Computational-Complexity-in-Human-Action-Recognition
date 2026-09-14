@@ -1,0 +1,11 @@
+direction,central_research_question,evidence_required
+Budget-conditioned inference,Can one model remain calibrated and Pareto-efficient over multiple budgets?,"Full budget curves, monotonicity violations, per-budget calibration and tail latency"
+Semantic temporal sparsity,Can redundant frames be removed without missing brief actions?,"Duration-stratified recall, retained-token distribution, worst-case compute"
+Causal streaming,How much quality is lost under bounded look-ahead and state?,"Time-to-detection, equal look-ahead, state memory and recovery tests"
+Uncertainty-aware escalation,Does extra compute activate primarily on difficult or shifted inputs?,"Shift benchmarks, escalation rate, risk-coverage and energy curves"
+Sparse/hybrid sensing,Does sensing-level sparsity reduce whole-system energy?,"Sensor-to-decision energy and latency, synchronization and fallback cost"
+Efficient foundation adaptation,When does adaptation beat training a compact specialist?,"Amortization assumptions, data regimes, adaptation and inference cost"
+Lifecycle learning,Which model minimizes cost over updates and inference?,"Update frequency, forgetting, replay/communication, cumulative energy"
+Compiler-memory co-design,Do theoretical savings translate across hardware?,"Operator traces, roofline analysis, at least two device classes"
+Trustworthy efficiency,Are savings equitable and robust?,"Per-class/subgroup cost, calibration, robustness, abstention performance"
+Benchmark governance,Can Pareto claims be reproduced independently?,"Versioned configurations, raw measurements, code and independent reruns"

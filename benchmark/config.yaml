@@ -1,0 +1,64 @@
+# Benchmark configuration for HAR-Complexity-Survey-Supplement
+# Matches the protocol described in Section 9.2 of the survey.
+
+benchmark:
+  seed: 42
+  batch_size: 1
+  num_frames: 16
+  resolution: 112          # square H = W = 112
+  channels: 3
+  warmup_iterations: 30
+  measured_iterations: 100
+  precisions: ["fp32", "fp16"]
+  device: "cuda:0"
+
+power:
+  enabled: true
+  sampling_hz: 25          # nominal NVML polling rate
+  idle_duration_s: 10.0    # idle baseline with model resident, no forward pass
+  idle_baseline_repeats: 1
+  use_pynvml: true
+
+timing:
+  synchronize: true        # torch.cuda.synchronize() around each measured pass
+  reset_peak_memory_each_run: true
+  report_percentiles: [50, 95]
+  compute_std: true
+
+models:
+  - name: "R3D-18"
+    package: "torchvision"
+    identifier: "r3d_18"
+    pretrained: false
+  - name: "MC3-18"
+    package: "torchvision"
+    identifier: "mc3_18"
+    pretrained: false
+  - name: "R(2+1)D-18"
+    package: "torchvision"
+    identifier: "r2plus1d_18"
+    pretrained: false
+  - name: "S3D"
+    package: "pytorchvideo"
+    identifier: "s3d"
+    pretrained: false
+  - name: "Swin3D-T"
+    package: "timm"
+    identifier: "swin3d_tiny"
+    pretrained: false
+
+output:
+  results_dir: "results"
+  raw_timings_pattern: "raw_timings_{precision}.csv"
+  raw_power_pattern: "raw_power_{precision}.csv"
+  idle_baselines_file: "idle_baselines.csv"
+  benchmark_results_file: "benchmark_results.csv"
+  energy_edp_results_file: "energy_edp_results.csv"
+  session_summaries_file: "session_summaries.csv"
+  gpu_status_file: "gpu_status.log"
+  save_raw: true
+
+reproducibility:
+  sessions: 3              # repeated on separate days in the original study
+  record_environment: true
+  record_gpu_status: true

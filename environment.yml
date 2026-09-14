@@ -1,0 +1,28 @@
+
+---
+
+## `environment.yml`
+
+```yaml
+name: har-complexity
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.0.1
+  - torchvision=0.15.2
+  - cudatoolkit=11.8
+  - numpy>=1.23
+  - pandas>=1.5
+  - scipy>=1.10
+  - pyyaml>=6.0
+  - matplotlib>=3.7
+  - tqdm>=4.65
+  - pip
+  - pip:
+      - pytorchvideo==0.1.1
+      - timm==0.9.2
+      - pynvml==11.5.0

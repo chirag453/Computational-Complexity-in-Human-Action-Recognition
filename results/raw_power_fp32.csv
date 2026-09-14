@@ -1,0 +1,7 @@
+session,model,precision,region,timestamp_s,power_w
+1,R3D-18,fp32,idle,0.000,45.210
+1,R3D-18,fp32,idle,0.040,45.185
+1,R3D-18,fp32,idle,0.080,45.230
+1,R3D-18,fp32,active,0.000,128.750
+1,R3D-18,fp32,active,0.040,128.910
+1,MC3-18,fp32,active,0.000,135.420

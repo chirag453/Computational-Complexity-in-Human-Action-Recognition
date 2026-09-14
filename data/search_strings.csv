@@ -1,0 +1,6 @@
+database,query_form,notes
+Google Scholar,"""human action recognition"" (efficient OR lightweight OR latency OR energy OR FLOPs OR compression)","Repeated with ""video action recognition"" and ""skeleton action recognition"""
+ACM Digital Library,"Abstract: (""human action recognition"" OR ""video action recognition"") AND Abstract: (efficient OR lightweight OR latency OR energy OR FLOPs OR compression)","Field-limited to Abstract"
+Scopus,"TITLE-ABS-KEY(""human action recognition"" OR ""video action recognition"" OR ""skeleton action recognition"") AND (efficient OR lightweight OR latency OR energy OR FLOPs OR compression)","Title-Abstract-Keyword search"
+PubMed,"(""human action recognition""[Title/Abstract]) AND (efficient[Title/Abstract] OR lightweight[Title/Abstract] OR latency[Title/Abstract] OR energy[Title/Abstract] OR compression[Title/Abstract])","Biomedical scope"
+IEEE Xplore,"(""human action recognition"" OR ""video action recognition"") AND (efficient OR lightweight OR latency OR energy OR FLOPs OR compression)","All Metadata"

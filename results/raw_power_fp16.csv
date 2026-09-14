@@ -1,0 +1,6 @@
+session,model,precision,region,timestamp_s,power_w
+1,R3D-18,fp16,idle,0.000,45.210
+1,R3D-18,fp16,idle,0.040,45.185
+1,R3D-18,fp16,active,0.000,112.340
+1,MC3-18,fp16,active,0.000,118.920
+1,Swin3D-T,fp16,active,0.000,145.610
