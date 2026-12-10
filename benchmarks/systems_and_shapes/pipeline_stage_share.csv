@@ -1,0 +1,9 @@
+platform,model,decode_share_pct,transform_share_pct,transfer_share_pct,forward_share_pct,postproc_share_pct,upstream_plus_preprocess_share_pct
+RTX A6000,R3D-18,55.4,12.1,2.4,31.4,0.5,67.5
+RTX A6000,MC3-18,56.9,12.4,2.5,29.6,0.6,69.3
+RTX A6000,R(2+1)D-18,52.3,11.4,2.3,35.1,0.5,63.7
+RTX A6000,Swin3D-T,44.6,10.7,2.0,41.8,0.5,55.3
+Jetson AGX Orin,R3D-18,51.7,14.2,0.3,35.3,0.5,66.0
+Jetson AGX Orin,MC3-18,50.3,13.8,0.3,37.3,0.5,64.1
+Jetson AGX Orin,R(2+1)D-18,47.3,13.0,0.2,40.9,0.5,60.2
+Jetson AGX Orin,Swin3D-T,33.4,10.0,0.2,57.4,0.4,43.4

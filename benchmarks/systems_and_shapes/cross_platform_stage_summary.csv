@@ -1,0 +1,9 @@
+device,runtime,power_mode,model,decode_p50_ms,transform_p50_ms,transfer_p50_ms,forward_p50_ms,postproc_p50_ms,wall_p50_ms,wall_p95_ms,peak_memory_gb,energy_j_per_clip,energy_ci_low,energy_ci_high,energy_scope,temp_c,status
+RTX A6000,PyTorch,300W,R3D-18,14.20,3.10,0.62,8.05,0.14,25.61,30.48,0.745,0.548,0.536,0.560,Board NVML estimate,64,Supported
+RTX A6000,PyTorch,300W,MC3-18,14.20,3.10,0.62,7.38,0.14,24.95,29.80,0.812,0.551,0.540,0.562,Board NVML estimate,65,Supported
+RTX A6000,PyTorch,300W,R(2+1)D-18,14.20,3.10,0.62,9.54,0.14,27.15,32.45,0.890,0.770,0.755,0.785,Board NVML estimate,66,Supported
+RTX A6000,PyTorch,300W,Swin3D-T,14.20,3.40,0.65,13.32,0.16,31.85,38.10,1.234,1.354,1.331,1.377,Board NVML estimate,68,Supported
+Jetson AGX Orin,TRT 8.5,30W,R3D-18,28.40,7.80,0.15,19.40,0.28,54.90,64.20,2.45,1.210,1.182,1.238,Module INA3221-checked,58,Supported
+Jetson AGX Orin,TRT 8.5,30W,MC3-18,28.40,7.80,0.15,21.10,0.28,56.50,66.10,2.62,1.265,1.235,1.295,Module INA3221-checked,59,Supported
+Jetson AGX Orin,TRT 8.5,30W,R(2+1)D-18,28.40,7.80,0.15,24.60,0.28,60.10,70.40,2.78,1.420,1.388,1.452,Module INA3221-checked,60,Supported
+Jetson AGX Orin,PyTorch,30W,Swin3D-T,28.40,8.50,0.18,48.90,0.32,85.10,99.80,4.12,2.180,2.125,2.235,Module INA3221-checked,63,FP16 fallback on LayerNorm

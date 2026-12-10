@@ -1,0 +1,6 @@
+variant,precision,nominal_gmacs_per_clip,top1_pct,top1_ci_low,top1_ci_high,delta_top1_pp,delta_ci_low,delta_ci_high,model_file_mb,forward_p50_ms,wall_p95_ms,energy_j_per_clip,energy_ci_low,energy_ci_high,overhead
+Baseline R(2+1)D-18,FP32,8.54,57.48,56.79,58.17,0,NR,NR,126.4,14.43,38.12,1.414,1.385,1.443,Reference checkpoint
+Structured Channel Pruning 30%,FP32,5.82,55.64,54.95,56.33,-1.84,-2.12,-1.56,88.9,10.85,33.90,1.045,1.021,1.069,+5 fine-tune epochs (4.2 GPU-hrs)
+PTQ INT8 TensorRT 8.5,INT8,8.54,56.91,56.22,57.60,-0.57,-0.79,-0.35,32.8,5.92,28.15,0.462,0.451,0.473,6.5 min calibration; 2 fallback layers
+Student R3D-10 no distillation,FP32,4.12,50.85,50.15,51.55,-6.63,-7.05,-6.21,54.2,6.40,28.70,0.485,0.474,0.496,30 epochs (14.8 GPU-hrs)
+Student R3D-10 + KD,FP32,4.12,53.42,52.72,54.12,-4.06,-4.45,-3.67,54.2,6.40,28.70,0.485,0.474,0.496,30 epochs + teacher logits (19.1 GPU-hrs)

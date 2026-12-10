@@ -1,0 +1,6 @@
+exclusion_code,count,description
+EC1,42,Non-HAR
+EC2,58,Missing protocol or cost metric
+EC3,19,Duplicate version
+EC4,14,Unverifiable source
+Total,133,Full-text exclusions Partition 2

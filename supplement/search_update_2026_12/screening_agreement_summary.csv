@@ -1,0 +1,4 @@
+stage,n_records,raw_agreement_pct,kappa,kappa_ci_low,kappa_ci_high,disagreements
+Title/abstract,1092,92.4,0.81,0.77,0.85,NR
+Full-text,174,94.8,0.87,0.80,0.94,9
+Extraction audit,42,NR,NR,NR,NR,11

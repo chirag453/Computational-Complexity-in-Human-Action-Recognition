@@ -1,0 +1,23 @@
+{
+  "workstation": {
+    "gpu": "NVIDIA RTX A6000",
+    "gpu_tdp_w": 300,
+    "cuda": "11.8",
+    "pytorch": "2.0.1",
+    "hostname": "NR",
+    "driver": "NR",
+    "os": "NR"
+  },
+  "embedded": {
+    "module": "NVIDIA Jetson AGX Orin 64 GB",
+    "power_mode": "30W MAXN/30W",
+    "jetpack": "5.1.2",
+    "tensorrt": "8.5.2",
+    "pytorch": "2.0.0",
+    "ina3221_sampler": "1 kHz",
+    "ambient_c": 25,
+    "thermal_soak_min": 10,
+    "hostname": "NR"
+  },
+  "captured_utc": "2026-12-08T18:00:00Z"
+}

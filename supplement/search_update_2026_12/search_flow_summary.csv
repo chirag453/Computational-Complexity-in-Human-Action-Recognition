@@ -1,0 +1,17 @@
+partition,stage,value,notes
+Partition 1,Database exports,NR,15 evidence rows retained; raw draft exports unretained
+Partition 1,Citation chaining,NR,contextual references only
+Partition 1,Records after deduplication,NR,non-PRISMA narrative partition
+Partition 1,Title/abstract excluded,NR,non-PRISMA narrative partition
+Partition 1,Full-text assessed,NR,non-PRISMA narrative partition
+Partition 1,Full-text excluded,NR,non-PRISMA narrative partition
+Partition 1,Included configurations,15,retained narrative configurations
+Partition 2,Database exports,1420,Scholar 480; IEEE Xplore 310; ACM DL 195; Scopus 290; PubMed 145
+Partition 2,Citation chaining,64,citation_chain_seeds
+Partition 2,Records after deduplication,1092,392 duplicates removed
+Partition 2,Title/abstract excluded,918,dual-reviewer kappa 0.81 [0.77,0.85]
+Partition 2,Full-text assessed,174,ft retrieval manifest
+Partition 2,Full-text excluded,133,EC1 42; EC2 58; EC3 19; EC4 14
+Partition 2,Included studies,41,27 new configurations
+Combined,Included configurations,42,15 Partition 1 + 27 Partition 2
+Combined,Distinct primary studies,34,across 42 configurations

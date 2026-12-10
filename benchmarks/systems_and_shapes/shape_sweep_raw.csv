@@ -1,0 +1,12 @@
+model,B,T,H,W,native_transform,gmacs_per_clip,forward_p50_ms,forward_p95_ms,throughput_clips_s,peak_alloc_gb,status
+R3D-18,1,8,112,112,false,4.27,4.68,5.42,213.7,0.482,ok
+R3D-18,1,16,112,112,true,8.54,8.05,9.34,124.2,0.745,ok
+R3D-18,1,32,112,112,false,17.08,15.42,17.85,64.9,1.280,ok
+R3D-18,1,16,224,224,false,34.16,26.90,31.10,37.2,2.410,ok
+R3D-18,4,16,224,224,false,34.16,89.40,101.20,44.7,8.640,ok
+R3D-18,4,32,224,224,false,68.32,176.80,198.50,22.6,16.920,ok
+Swin3D-T,1,16,112,112,false,11.02,13.32,15.67,75.1,1.234,ok
+Swin3D-T,1,32,224,224,true,88.14,24.80,28.90,40.3,2.180,ok
+Swin3D-T,1,7,112,112,false,NR,NR,NR,NR,NR,UNSUPPORTED_WINDOW_SHAPE
+TimeSformer-L,4,96,224,224,false,1190.0,NR,NR,NR,NR,CUDA_OOM
+TimeSformer-L,1,96,224,224,true,1190.0,118.4,NR,NR,NR,ok

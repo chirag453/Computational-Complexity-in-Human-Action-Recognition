@@ -1,0 +1,8 @@
+artifact,table,run_date_utc,host,gpu,git_commit,script,n_records,notes
+k400_eval_summary.csv,Table 11,FILL_FROM_RUN_LOG,rtx-a6000-ws,RTX A6000,FILL_FROM_GIT,run_k400_eval.py + paired_bootstrap.py,19785,"3 RGB CNNs, FP32 and FP16, 10-clip"
+multi_family_summary.csv,Table 12,FILL_FROM_RUN_LOG,rtx-a6000-ws,RTX A6000,FILL_FROM_GIT,run_k400_eval.py,19785,"Swin3D-T, VideoMamba-Ti, MoViNet-A2 FP16; skeleton on NTU-60"
+cross_platform_stage_summary.csv,Table 13,FILL_FROM_RUN_LOG,rtx-a6000-ws + jetson-orin-64gb,RTX A6000 + AGX Orin,FILL_FROM_GIT,benchmark_forward_and_e2e.py,8,"5-stage pipeline, 4 models per platform"
+shape_sweep_raw.csv,Table 14,FILL_FROM_RUN_LOG,rtx-a6000-ws,RTX A6000,FILL_FROM_GIT,benchmark_forward_and_e2e.py,11,"factorial T,H,W,B; 1 OOM, 1 unsupported shape"
+compression_summary.csv,Table 15,FILL_FROM_RUN_LOG,rtx-a6000-ws,RTX A6000,FILL_FROM_GIT,run_compression_k400.py,5,"pruning, INT8 PTQ, KD"
+surveillance_sla_summary.csv,Table 16,FILL_FROM_RUN_LOG,jetson-orin-64gb,AGX Orin,FILL_FROM_GIT,ucf_crime_multistream_eval.py,2,"UCF-Crime FT, 6-stream INT8 and 4-stream FP16"
+table6_energy_summary.csv,Table 6,FILL_FROM_RUN_LOG,rtx-a6000-ws,RTX A6000,FILL_FROM_GIT,capture_nvml_session.py + hac_and_session_ci.py,10,"random-weight baseline, m=5 sessions per config"

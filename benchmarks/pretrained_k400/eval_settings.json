@@ -1,0 +1,13 @@
+{
+  "dataset": "Kinetics-400 validation",
+  "n_playable_videos": 19785,
+  "n_excluded_videos": 215,
+  "exclusion_reasons": {"unavailable": 147, "corrupt": 68},
+  "bootstrap": {"n_resamples": 10000, "seed": 2026, "unit": "video"},
+  "paired_accuracy_models": ["R3D-18", "MC3-18", "R(2+1)D-18"],
+  "checkpoint_hashes": {
+    "R3D-18": "b9243449",
+    "MC3-18": "a5128a1d",
+    "R(2+1)D-18": "970147f9"
+  }
+}
